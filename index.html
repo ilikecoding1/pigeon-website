@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wings of the City – A Documentary About Pigeons</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0e1116;
+      --bg-light: #f5f7fa;
+      --accent: #9bbcff;
+      --text-dark: #1a1a1a;
+      --text-light: #eaeaea;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.8;
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+        url('https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 6vw, 5rem);
+      font-weight: 900;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 800px;
+      font-size: 1.2rem;
+      color: #d0d6e0;
+    }
+
+    section {
+      padding: 6rem 10vw;
+      background: var(--bg-dark);
+    }
+
+    section.light {
+      background: var(--bg-light);
+      color: var(--text-dark);
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      margin-bottom: 2rem;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    p {
+      margin-bottom: 1.5rem;
+    }
+
+    .quote {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-style: italic;
+      color: var(--accent);
+      margin: 4rem 0;
+      text-align: center;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 16px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      padding: 3rem;
+      text-align: center;
+      background: #090b10;
+      color: #8b92a3;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Wings of the City</h1>
+      <p>
+        A deep, cinematic documentary exploring pigeons — the most misunderstood birds on Earth.
+        From ancient messengers to modern city survivors, this is their untold story.
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <h2>The Origins of Pigeons</h2>
+    <div class="content">
+      <div>
+        <p>
+          Pigeons, scientifically known as <strong>Columba livia</strong>, have lived alongside humans for thousands of years.
+          Long before cities dominated the landscape, pigeons nested on cliffs and rocky coastlines.
+          When humans began constructing stone buildings, pigeons naturally adapted, treating our cities as artificial cliffs.
+        </p>
+        <p>
+          Archaeological evidence shows pigeons were domesticated over 5,000 years ago.
+          Ancient civilizations valued them for food, religious symbolism, and most importantly — communication.
+          Their extraordinary homing ability made them ideal messengers long before electricity or satellites existed.
+        </p>
+        <p>
+          The relationship between pigeons and humans is one of cooperation, dependence, and eventual neglect.
+          Once celebrated, pigeons later became ignored and misunderstood as urban environments evolved.
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1543877087-ebf71fde2be1" alt="Ancient pigeon illustration">
+    </div>
+  </section>
+
+  <section class="light">
+    <h2>Pigeons and Human History</h2>
+    <div class="content">
+      <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3" alt="Pigeon close-up">
+      <div>
+        <p>
+          Throughout history, pigeons played critical roles in warfare and communication.
+          During World War I and World War II, homing pigeons carried vital messages across enemy lines.
+          Some pigeons were even awarded medals for bravery, saving thousands of lives.
+        </p>
+        <p>
+          One famous pigeon, <em>Cher Ami</em>, successfully delivered a message despite being severely injured,
+          allowing trapped soldiers to be rescued. These birds demonstrated intelligence, loyalty, and resilience.
+        </p>
+        <p>
+          Despite their contributions, pigeons were quickly forgotten once technology advanced.
+          Radios replaced wings, and pigeons were left behind in the shadows of skyscrapers.
+        </p>
+      </div>
+    </div>
+
+    <div class="quote">
+      “They once carried our words across continents — now they are ignored at our feet.”
+    </div>
+  </section>
+
+  <section>
+    <h2>Life in the Modern City</h2>
+    <p>
+      Today, pigeons thrive in urban environments across the globe.
+      They navigate traffic, recognize human faces, and memorize food locations.
+      Scientific studies reveal that pigeons can outperform humans in certain visual recognition tasks.
+    </p>
+    <p>
+      Often labeled as pests, pigeons are in fact highly adaptive survivors.
+      Their presence highlights how wildlife evolves alongside human expansion.
+      Cities may seem hostile, but pigeons have mastered them with quiet intelligence.
+    </p>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1495344517868-8ebaf0a2044a" alt="City pigeon">
+      <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22" alt="Pigeon flying">
+      <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8" alt="Pigeon portrait">
+      <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551" alt="Pigeons in city">
+    </div>
+  </section>
+
+  <section class="light">
+    <h2>Why Pigeons Matter</h2>
+    <p>
+      Pigeons remind us that nature does not disappear — it adapts.
+      They are living symbols of coexistence between humans and animals.
+      Understanding pigeons means understanding ourselves and the environments we create.
+    </p>
+    <p>
+      This documentary invites viewers to look again at the birds they pass every day.
+      Not as pests, but as survivors, messengers, and silent witnesses of human history.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Wings of the City Documentary • Designed for educational and artistic purposes</p>
+  </footer>
+
+</body>
+</html>
